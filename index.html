@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; }
+
+        nav {
+            background: linear-gradient(to right, #e74c3c, #f39c12);
+            color: white;
+            padding: 15px 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav h1 { font-size: 24px; }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://source.unsplash.com/random/1920x1080/?dark-texture');
+            background-size: cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+        .hero h1 { font-size: 4.5rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.8rem; margin-bottom: 30px; }
+        .btn {
+            background: #e74c3c;
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.3rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        section { padding: 100px 5%; }
+        h2 { text-align: center; font-size: 2.8rem; margin-bottom: 50px; color: #222; }
+
+        #about { background: #f8f9fa; display: flex; align-items: center; gap: 50px; }
+        #about img { width: 350px; border-radius: 10px; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+
+        #services { background: white; }
+        .service-item { margin-bottom: 40px; }
+        .service-item h3 { font-size: 1.6rem; color: #e74c3c; }
+
+        #skills {
+            background: linear-gradient(to right, #e74c3c, #f39c12);
+            color: white;
+        }
+        .skill-bar { margin-bottom: 25px; }
+        .skill-name { display: flex; justify-content: space-between; margin-bottom: 8px; font-weight: bold; }
+        .bar { height: 15px; background: rgba(255,255,255,0.3); border-radius: 10px; overflow: hidden; }
+        .progress { height: 100%; background: #fff; }
+
+        #contact { background: #1e3a5f; color: white; }
+        .contact-container { display: flex; gap: 50px; max-width: 1100px; margin: 0 auto; }
+        input, textarea { width: 100%; padding: 15px; margin: 10px 0; border: none; border-radius: 5px; font-size: 1rem; }
+        .send-btn { background: #e74c3c; color: white; padding: 15px 40px; border: none; border-radius: 5px; font-size: 1.1rem; cursor: pointer; }
+
+        footer { background: #222; color: white; text-align: center; padding: 20px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>michael talema</h1>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Service</a>
+            <a href="#skills">Skill</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>Hello, I am michael talema</h1>
+        <p>I am G11 Web Design student</p>
+        <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})" class="btn">contact</button>
+    </section>
+
+    <section id="about">
+        <img src="https://picsum.photos/id/1005/400/500" alt="miko tata">
+        <div>
+            <h2>About Me</h2>
+            <p>Hi, my name is michael talema. I am Web Design and Development teacher for grade 11 students. I have my own youtube channel, which has math and tech related educational contents for now. click here to lookat in the coming times the channel will become multidisciplinary site.</p>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2>My Services</h2>
+        <div class="service-item"><h3>🌐 Web Design</h3><p>I design a website by using html, css and javascript as wellas adobe results!</p></div>
+        <div class="service-item"><h3>📱 App Design</h3><p>I design application softwares by using html, css and javascript as wellas adobe results!</p></div>
+        <div class="service-item"><h3>📺 Teaching</h3><p>I give tutorial on youtube under natural science disciplines and in mathematics</p></div>
+    </section>
+
+    <section id="skills">
+        <h2>My creative Skills</h2>
+        <div class="skill-bar"><div class="skill-name"><span>HTML</span><span>90%</span></div><div class="bar"><div class="progress" style="width:90%"></div></div></div>
+        <div class="skill-bar"><div class="skill-name"><span>CSS</span><span>85%</span></div><div class="bar"><div class="progress" style="width:85%"></div></div></div>
+        <div class="skill-bar"><div class="skill-name"><span>PHP</span><span>40%</span></div><div class="bar"><div class="progress" style="width:40%"></div></div></div>
+        <div class="skill-bar"><div class="skill-name"><span>JAVASCRIPT</span><span>65%</span></div><div class="bar"><div class="progress" style="width:65%"></div></div></div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-container">
+            <div class="form-box">
+                <form>
+                    <input type="text" placeholder="your name" required>
+                    <input type="email" placeholder="your emailaddress" required>
+                    <input type="text" placeholder="your subject" required>
+                    <textarea rows="6" placeholder="message" required></textarea>
+                    <button type="submit" class="send-btn">send message</button>
+                </form>
+            </div>
+            <div class="info">
+                <p>please contact and support me, just send your subjects and let me here you</p>
+                <p>📍 address</p>
+                <p>📞 +251-707-05-72-05</p>
+                <p>✉️ contact@michaeltalema@gmail.com</p>
+                <p>Facebook • Instagram • YouTube</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 miko x eagle - All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
